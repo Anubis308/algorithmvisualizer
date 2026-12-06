@@ -1,0 +1,83 @@
+:host {
+  --bar: rgb(245 0 90 / 0.55);
+  --bar-comparing: #1565c0;
+  --bar-writing: #ff8f00;
+  --bar-sorted: #2e7d32;
+
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 0 16px 16px;
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 8px 16px;
+}
+
+.buttons {
+  display: flex;
+  gap: 8px;
+  padding-top: 8px;
+}
+
+.status,
+.steps {
+  margin: 0;
+  text-align: center;
+}
+
+.chart {
+  display: flex;
+  align-items: flex-end;
+  gap: 1px;
+  height: 60vh;
+  min-height: 200px;
+
+  &.thin {
+    gap: 0;
+  }
+}
+
+.bar {
+  flex: 1 1 0;
+  min-width: 1px;
+  background: var(--bar);
+}
+
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  li {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+}
+
+.swatch {
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  background: var(--bar);
+}
+
+// Later rules win, so the most transient state is shown on top.
+.sorted {
+  background: var(--bar-sorted);
+}
+.comparing {
+  background: var(--bar-comparing);
+}
+.writing {
+  background: var(--bar-writing);
+}
